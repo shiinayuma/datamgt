@@ -1,14 +1,19 @@
 import random
 
 print("Tossing a coin...")
-rounds = []
+results = []
 
 for i in range(1, 4):
-    result = random.choice(["Heads", "Tails"])
-    rounds.append(result)
-    print(f"Round {i}: {result}")
+    side = random.choice(["Heads", "Tails"])
+    results.append(side)
+    print(f"Round {i}: {side}")
 
-heads_count = rounds.count("Heads")
-tails_count = rounds.count("Tails")
+heads = results.count("Heads")
+tails = results.count("Tails")
+print(f"Heads: {heads}, Tails: {tails}")
 
-print(f"Heads: {heads_count}, Tails: {tails_count}")
+# 勝敗判定を追加
+if heads > tails:
+    print("You won")
+else:
+    print("You lost")
