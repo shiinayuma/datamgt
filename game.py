@@ -1,14 +1,18 @@
 import random
 
+
+print("Who are you?")
+name = input("> ")
+print(f"Hello, {name}!")
+
 print("Tossing a coin...")
-rounds = []
+results = []
 
 for i in range(1, 4):
-    result = random.choice(["Heads", "Tails"])
-    rounds.append(result)
-    print(f"Round {i}: {result}")
+    side = random.choice(["Heads", "Tails"])
+    results.append(side)
+    print(f"Round {i}: {side}")
 
-heads_count = rounds.count("Heads")
-tails_count = rounds.count("Tails")
-
-print(f"Heads: {heads_count}, Tails: {tails_count}")
+heads = results.count("Heads")
+tails = results.count("Tails")
+print(f"Heads: {heads}, Tails: {tails}")
