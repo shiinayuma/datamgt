@@ -1,5 +1,10 @@
 import random
 
+# ユーザー名入力（user_nameブランチから統合）
+print("Who are you?")
+name = input("> ")
+print(f"Hello, {name}!")
+
 print("Tossing a coin...")
 results = []
 
@@ -12,8 +17,8 @@ heads = results.count("Heads")
 tails = results.count("Tails")
 print(f"Heads: {heads}, Tails: {tails}")
 
-# 勝敗判定を追加
+# 勝敗メッセージをユーザー名に変更
 if heads > tails:
-    print("You won")
+    print(f"{name} won!")
 else:
-    print("You lost")
+    print(f"{name} lost!")
